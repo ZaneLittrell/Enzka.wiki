@@ -1,1 +1,5 @@
-Welcome to the Enzka wiki!
+# Enzka
+
+## Table of contents
+
+ [Rules](https://github.com/CapitalistLepton/Enzka/wiki/Rules)
